@@ -1,0 +1,9 @@
+title: WindSigh 的笔记
+description: 记录科研、工程与学习过程
+author: WindSigh
+theme: minima
+lang: zh-CN
+timezone: Asia/Shanghai
+permalink: /:categories/:year/:month/:day/:title/
+header_pages:
+  - about.md
